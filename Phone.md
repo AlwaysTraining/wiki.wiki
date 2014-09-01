@@ -1,4 +1,4 @@
-# Galaxy s3 relay
+# Cyanogen 10.2 or 11 on Galaxy s3 relay
 [Basic Documentation](http://wiki.cyanogenmod.org/w/Install_CM_for_apexqtmo)
 
 ## Downloads
