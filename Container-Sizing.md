@@ -1,3 +1,5 @@
+## LXC
+
 ### Dependencies
 
 Install packages
@@ -11,3 +13,11 @@ Disable selinux
 ### Create container
 
 Start Virt manager, add LXC connection, start new application container, select all defaults
+
+
+## cgroups
+
+### Dependencies
+
+`sudo yum install libcgroup-tools`
+
