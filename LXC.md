@@ -7,3 +7,7 @@ Install packages
 Disable selinux
 
 `vim /etc/selinux/config && reboot`
+
+### Create container
+
+Start Virt manager, add LXC connection, start new application container, select all defaults
