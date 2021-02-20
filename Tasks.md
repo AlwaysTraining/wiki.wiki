@@ -61,5 +61,9 @@ graph BT
     research_summer_childcare-->email_skelator_about_summer                
   end     
 
+  subgraph financials               
+    retirement_autopilot{{retirement autopilot}}
+    intrum_alloc{{interum_alloc}}
+
 ```
 
