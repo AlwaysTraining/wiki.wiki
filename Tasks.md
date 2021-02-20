@@ -1,18 +1,45 @@
   ```mermaid
-  sequenceDiagram
-  participant U as User
-  participant C as Client
-  participant S as Server
-  participant DB as Database
+graph BT
+  subgraph initramfs
+    / === ibin[bin]
+    / --- DEV((dev))
+    / === ilib[lib]
+    / --- proc((proc))
+    / === tmp
 
-  U ->> C: Fill username
-  U ->> C: Fill password
-  C ->> U: Enable "Login" button
-  U ->> C: Click "Login" button
-  C ->>+ S: POST /login
-  S ->>+ DB: SELECT FROM users
-  Note over S,DB: See login.py for impl. details
-  DB -->>- S: results
-  S -->>- C: { authenticated: true }
-  C ->> U: redirect /home
+    /   === usr
+    usr === bin
+    bin === ENV(env)
+
+    tmp --- root
+    tmp --- users((users))
+
+    root --- RDEV((dev))
+    root --- rproc((proc))
+    root --- rtmp((tmp))
+
+    root --- home((home))
+  end
+
+  subgraph usersfs
+    .workdirs
+    nodeos
+    uroot[root]
+
+    nodeos --- NDEV((dev))
+    nodeos --- nproc((proc))
+    nodeos --- ntmp((tmp))
+  end
+
+  home === .workdirs
+  home === nodeos
+  home === uroot
+
+  users -.-> home
+
+  DEV  -.- NDEV
+  proc -.- nproc
+
+  DEV  -.- RDEV
+  proc -.- rproc
   ```
