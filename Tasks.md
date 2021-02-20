@@ -21,9 +21,7 @@ graph BT
     root --- home((home))
   end
 
-  subgraph todo
-    fix_dlc_light_account
-    learn_mermaid
+  subgraph usersfs
     .workdirs
     nodeos
     uroot[root]
@@ -44,5 +42,10 @@ graph BT
 
   DEV  -.- RDEV
   proc -.- rproc
+
+  subgraph todo
+    fix_dlc_light_account
+    learn_mermaid
+  end
 ```
 
