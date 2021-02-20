@@ -47,5 +47,13 @@ graph BT
     fix_dlc_light_account
     learn_mermaid
   end
+  subgraph ideas
+    decide_on_retraining_proxy-->develop_retraining
+    develop_retraining-->prove_live_retraining_works
+
+    mix_in_qc_algorithm_tuning
+    buisness_plan_for_predictor_app
+
+
 ```
 
