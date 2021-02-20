@@ -59,7 +59,7 @@ graph BT
   subgraph skeletor                   
     email_skelator_about_ymca-->email_skelator_about_summer
     research_summer_childcare-->email_skelator_about_summer                
-    
+  end     
 
 ```
 
