@@ -64,6 +64,16 @@ graph BT
   subgraph financials               
     retirement_autopilot{retirement autopilot}
     intrum_alloc{interum_alloc}
+
+    subgraph taxes
+      should_i_rollover_max_to_roth_each_year-->backdoor_roth_conversion
+      prepare_tax_docs
+      autotransfer_est_payments_to_money_market_and_back
+
+   end %% taxes
+  
+            
+
   end
 
 ```
