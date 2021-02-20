@@ -64,6 +64,7 @@ graph BT
   subgraph financials               
     retirement_autopilot{{retirement autopilot}}
     intrum_alloc{{interum_alloc}}
+  end
 
 ```
 
