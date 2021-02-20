@@ -1,4 +1,4 @@
-  ```mermaid
+```mermaid
 graph BT
   subgraph initramfs
     / === ibin[bin]
@@ -21,7 +21,9 @@ graph BT
     root --- home((home))
   end
 
-  subgraph usersfs
+  subgraph todo
+    fix_dlc_light_account
+    learn_mermaid
     .workdirs
     nodeos
     uroot[root]
@@ -42,4 +44,5 @@ graph BT
 
   DEV  -.- RDEV
   proc -.- rproc
-  ```
+```
+
