@@ -47,6 +47,7 @@ graph BT
     fix_dlc_light_account
     learn_mermaid
   end
+
   subgraph ideas
     decide_on_retraining_proxy-->develop_retraining
     develop_retraining-->prove_live_retraining_works
@@ -55,6 +56,10 @@ graph BT
     buisness_plan_for_predictor_app
   end
 
+  subgraph skeletor                   
+    email_skelator_about_ymca-->email_skelator_about_summer
+    research_summer_childcare-->email_skelator_about_summer                
+    
 
 ```
 
