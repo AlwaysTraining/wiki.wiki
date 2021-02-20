@@ -29,6 +29,12 @@ graph BT
       autotransfer_est_payments_to_money_market_and_back
 
    end %% taxes
+
+   subgraph long_term_tilt_strategy
+     await_new_fundadvice-->implement_advice
+     update_review_materials-->await_new_fundadvice
+   end %% long_term_tilt_strategy
+        
   
             
 
