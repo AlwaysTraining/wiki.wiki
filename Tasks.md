@@ -28,22 +28,27 @@ graph BT
       prepare_tax_docs
       autotransfer_est_payments_to_money_market_and_back
 
-   end %% taxes
+    end %% taxes
 
-   subgraph long_term_tilt_strategy
-     await_new_fundadvice-->implement_advice
-     update_review_materials-->await_new_fundadvice
-   end %% long_term_tilt_strategy
+    subgraph long_term_tilt_strategy
+      await_new_fundadvice-->implement_advice
+      update_review_materials-->await_new_fundadvice
+    end %% long_term_tilt_strategy
 
-   subgraph budget
-     setup_budget_for_tracking-->update_budget
-   end %% budget
-            
-                       
+    subgraph budget
+      setup_budget_for_tracking-->update_budget
+    end %% budget
+
+    intrum_alloc-->long_term_tilt_strategy
+    long_term_tilt_strategy-->retirement_autopilot
+    long_term_tilt_strategy-->should_i_rollover_max_to_roth_each_year
+    long_term_tilt_strategy-->backdoor_roth_conversion
+        
+    prepare_tax_docs-->update_budget                                 
   
             
 
-end %% BT
+  end %% financials
 
 ```
 
