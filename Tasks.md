@@ -35,7 +35,7 @@ graph BT
      update_review_materials-->await_new_fundadvice
    end %% long_term_tilt_strategy
 
-   subgraph budget{
+   subgraph budget
      setup_budget_for_tracking-->update_budget
    end %% budget
             
