@@ -1,6 +1,7 @@
 
 
 - view what is taking space [link](https://one.google.com/storage?utm_source=gmail&utm_medium=web&utm_campaign=assist_card&utm_content=near_quota&pli=1)
+- or [link](https://one.google.com/storage/management)
 
 # Clean out gmail
 
@@ -10,4 +11,5 @@
 ![image](https://user-images.githubusercontent.com/3247686/222972394-20915563-5db6-4297-8aba-2f07d065e379.png)
 
 ## Delete old videos
-- zoom out in web viewer, use shift click
+- search only videos: [link](https://photos.google.com/search/_tv_)
+- zoom out in web viewer, use shift click, then move to trash
